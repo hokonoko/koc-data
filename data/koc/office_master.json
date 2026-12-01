@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:58:33.480434+00:00",
+  "generated_at": "2026-12-01T18:17:32.252734+00:00",
   "sources": [
     "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%AA%E3%83%96%E3%82%B3%E3%83%B3%E3%83%88",
     "https://raw.githubusercontent.com/satory074/m1-omoroi/main/data/combi",
@@ -82,6 +82,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "TKO": [
@@ -112,6 +140,34 @@
         "year": "2013",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ロバート": [
@@ -180,6 +236,34 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -250,6 +334,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "インパルス": [
@@ -272,6 +384,34 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -296,6 +436,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ロッチ": [
@@ -319,6 +487,34 @@
         "year": "2015",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ジャルジャル": [
@@ -355,6 +551,34 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -404,6 +628,34 @@
         "year": "2014",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "エレキコミック": [
@@ -413,6 +665,34 @@
         "year": "2010",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "TC",
+        "office_normalized": "TC",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "TC",
+        "office_normalized": "TC",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "TC",
+        "office_normalized": "TC",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "TC",
+        "office_normalized": "TC",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "鬼ヶ島": [
@@ -429,6 +709,34 @@
         "year": "2013",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ラブレターズ": [
@@ -473,6 +781,13 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "ASH",
+        "office_normalized": "ASH",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "トップリード": [
@@ -496,6 +811,27 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "バイきんぐ": [
@@ -505,6 +841,20 @@
         "year": "2012",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "SMA",
+        "office_normalized": "SMA",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "SMA",
+        "office_normalized": "SMA",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "さらば青春の光": [
@@ -556,6 +906,20 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "かもめんたる": [
@@ -586,6 +950,13 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "サンM",
+        "office_normalized": "サンM",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "うしろシティ": [
@@ -609,6 +980,13 @@
         "year": "2015",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "劇団夜ふかしの会（": [
@@ -633,6 +1011,34 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -664,6 +1070,13 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "マセキ",
+        "office_normalized": "マセキ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "アルコ&ピース": [
@@ -679,6 +1092,20 @@
         "office_normalized": "太田プロダクション",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -721,6 +1148,20 @@
         "year": "2014",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "巨匠": [
@@ -829,6 +1270,27 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "藤崎マーケット": [
@@ -884,6 +1346,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "タイムマシーン3号": [
@@ -899,6 +1389,13 @@
         "office_normalized": "太田プロダクション",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "アップ",
+        "office_normalized": "アップ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -1035,6 +1532,27 @@
         "year": "2017",
         "source": "wikipedia_koc_final",
         "confidence": "high"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ハナコ": [
@@ -78527,6 +79045,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "美たんさん": [
@@ -124065,6 +124611,20 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ハライチ": [
@@ -131989,6 +132549,34 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "朝倉小松崎": [
@@ -136275,6 +136863,13 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "VF",
+        "office_normalized": "VF",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ジャンクシティ": [
@@ -140164,6 +140759,13 @@
         "office_normalized": "マセキ芸能社",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "マセキ",
+        "office_normalized": "マセキ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -144197,6 +144799,13 @@
         "office_normalized": "SMA",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "SMA",
+        "office_normalized": "SMA",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -164404,6 +165013,20 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "K’",
+        "office_normalized": "K’",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "K’",
+        "office_normalized": "K’",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "ガスマスクガール": [
@@ -180677,6 +181300,13 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -291701,6 +292331,27 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "チョコ バッツ": [
@@ -357528,6 +358179,27 @@
         "year": "",
         "source": "m1_omoroi_combi",
         "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
       }
     ],
     "十日間": [
@@ -378310,6 +378982,13 @@
         "office_normalized": "アマチュア",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "松竹",
+        "office_normalized": "松竹",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ],
@@ -403169,6 +403848,239 @@
         "office_normalized": "吉本興業",
         "year": "",
         "source": "m1_omoroi_combi",
+        "confidence": "medium"
+      }
+    ],
+    "インスタントジョンソン": [
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "太田",
+        "office_normalized": "太田",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ザ・プラン9": [
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ニブンノゴ!": [
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2008",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ななめ45°": [
+      {
+        "office_raw": "ホリ",
+        "office_normalized": "ホリ",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ホリ",
+        "office_normalized": "ホリ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ホリ",
+        "office_normalized": "ホリ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "エネルギー": [
+      {
+        "office_raw": "浅井",
+        "office_normalized": "浅井",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ジューシーズ": [
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ビーフケーキ": [
+      {
+        "office_raw": "大・吉",
+        "office_normalized": "大・吉",
+        "year": "2009",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ZEN": [
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ザ・ゴールデンゴールデン": [
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "シャカ": [
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2010",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      },
+      {
+        "office_raw": "ナベ",
+        "office_normalized": "ナベ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "5GAP": [
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ツィンテル": [
+      {
+        "office_raw": "マセキ",
+        "office_normalized": "マセキ",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "パンサー": [
+      {
+        "office_raw": "東・吉",
+        "office_normalized": "東・吉",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "ピテカントロプス": [
+      {
+        "office_raw": "人力",
+        "office_normalized": "人力",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
+        "confidence": "medium"
+      }
+    ],
+    "夜ふかしの会": [
+      {
+        "office_raw": "フリー",
+        "office_normalized": "フリー",
+        "year": "2011",
+        "source": "fan_takomusuko_semifinal",
         "confidence": "medium"
       }
     ]

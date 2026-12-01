@@ -34,3 +34,19 @@ M-1グランプリ版（m1-omoroi / M-1_Grand_Pix）と同じ粒度を目指し�
 - 事務所：決勝進出者は Wikipedia から当時所属を取得。1回戦全員分は M-1オモロイの belong との名前突き合わせで補完しています（年ごとの所属ではない点に注意）。
 
 詳しくは DATA_NOTICE.md と生成された COVERAGE.md を参照してください。
+
+
+## 追加取得手段（欠け部分の補完）
+
+- scripts/crawl_wayback.py
+  - Internet Archive のスナップショットから旧公式ページを復元
+  - 2009年の1回戦個別ページ14セッションを取得済み
+  - Wayback はレート制限がかかるため --delay 5 以上を推奨
+
+- scripts/crawl_fan_semifinalists.py
+  - タコムスコの準決勝進出者マトリクス（2008–2011）を取り込み
+  - data/koc/fan_semifinalists.csv に保存
+
+- scripts/crawl_commoncrawl.py
+  - Common Crawl の複数インデックスを横断して旧ページを探索
+  - data/koc/commoncrawl_index.json に収録URLを保存

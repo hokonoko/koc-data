@@ -132,9 +132,27 @@ def archive_annotations() -> list[dict]:
     return rows
 
 
+def fan_offices() -> list[dict]:
+    import csv
+    path = DATA / "fan_semifinalists.csv"
+    if not path.exists():
+        return []
+    out = []
+    with path.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            office = r.get("office_raw", "")
+            out.append({
+                "team": r["team"], "year": r["year"], "office_raw": office,
+                "office_normalized": normalize(office),
+                "source": "fan_takomusuko_semifinal", "confidence": "medium",
+                "years": r["year"], "note": "abbreviated office label on fan page",
+            })
+    return out
+
+
 def main() -> None:
     ensure_dirs()
-    rows = wikipedia_finalists() + archive_annotations() + m1_combi_offices()
+    rows = wikipedia_finalists() + archive_annotations() + m1_combi_offices() + fan_offices()
     # de-duplicate by (team, year, office_raw, source)
     seen = set()
     uniq = []

@@ -6,11 +6,11 @@
 - final_results.csv: 967 行 / 年: 2008-2026
 - judge_scores.csv: 745 行 / 年: 2015-2025
 - edition_judges.csv: 55 行 / 年: 2015-2025
-- offices.csv: 45050 行 / 年: 2008-2026
-- rounds/2008.json: セッション 26 / 出場者 0 / 合格者 403 / final=1, first=18, second=7
-- rounds/2009.json: セッション 14 / 出場者 1276 / 合格者 0 / first=14
-- rounds/2010.json: セッション 0 / 出場者 0 / 合格者 0 / 
-- rounds/2011.json: セッション 0 / 出場者 0 / 合格者 0 / 
+- offices.csv: 45176 行 / 年: 2008-2026
+- rounds/2008.json: セッション 27 / 出場者 0 / 合格者 425 / final=1, first=18, second=7, semifinal=1
+- rounds/2009.json: セッション 15 / 出場者 1276 / 合格者 28 / first=14, semifinal=1
+- rounds/2010.json: セッション 1 / 出場者 0 / 合格者 34 / semifinal=1
+- rounds/2011.json: セッション 1 / 出場者 0 / 合格者 42 / semifinal=1
 - rounds/2012.json: セッション 0 / 出場者 0 / 合格者 0 / 
 - rounds/2013.json: セッション 0 / 出場者 0 / 合格者 0 / 
 - rounds/2014.json: セッション 0 / 出場者 0 / 合格者 0 / 
@@ -27,6 +27,6 @@
 - rounds/2025.json: セッション 31 / 出場者 3952 / 合格者 621 / final=1, first=19, quarterfinal=4, second=5, semifinal=2
 - rounds/2026.json: セッション 31 / 出場者 3864 / 合格者 627 / final=1, first=19, quarterfinal=4, second=5, semifinal=2
 
-決勝進出チーム 87 組のうち、事務所マスタに存在するチーム: 85 組 (98%)
+決勝進出チーム 87 組のうち、事務所マスタに存在するチーム: 86 組 (99%)
 
 注: 1回戦の出場者は公式アーカイブの表記に依存するため、表記ゆれによる取りこぼしがあります。

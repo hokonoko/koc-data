@@ -7,6 +7,8 @@
 | gmmtea/owarai-data | https://github.com/gmmtea/owarai-data | 決勝結果・審査員別得点 | リポジトリに LICENSE の設定なし |
 | Wikipedia キングオブコント | https://ja.wikipedia.org/wiki/キングオブコント | 決勝結果・当時所属事務所 | CC BY-SA 4.0（帰属・同一条件） |
 | KOC 公式アーカイブ | https://archive.king-of-conte.com/ | 1回戦〜の出場者・合格者 | 主催者に著作権がある可能性 |
+| タコムスコ（http://www.takomusuko.com/king-of-conte.htm） | 2008–2011 準決勝進出者マトリクス | ファンページ。著作権・利用条件は要確認 |
+| Internet Archive / Common Crawl | 旧公式ページのアーカイブ | 原ページの著作権は別途継承 |
 | satory074/m1-omoroi | https://github.com/satory074/m1-omoroi | コンビの所属（belong） | LICENSE なし。年ごとの所属ではない |
 
 ## 方針（提案）
