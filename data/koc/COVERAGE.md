@@ -13,7 +13,7 @@
 - rounds/2011.json: セッション 1 / 出場者 0 / 合格者 42 / semifinal=1
 - rounds/2012.json: セッション 0 / 出場者 0 / 合格者 0 / 
 - rounds/2013.json: セッション 0 / 出場者 0 / 合格者 0 / 
-- rounds/2014.json: セッション 0 / 出場者 0 / 合格者 0 / 
+- rounds/2014.json: セッション 1 / 出場者 36 / 合格者 0 / semifinal=1
 - rounds/2015.json: セッション 54 / 出場者 2831 / 合格者 239 / final=1, first=22, semifinal=1, unknown=30
 - rounds/2016.json: セッション 51 / 出場者 2825 / 合格者 225 / final=1, first=20, semifinal=1, unknown=29
 - rounds/2017.json: セッション 43 / 出場者 2636 / 合格者 208 / first=16, quarterfinal=1, semifinal=1, unknown=25

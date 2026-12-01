@@ -1,7 +1,7 @@
 {
   "year": 2009,
   "source_base": "https://archive.king-of-conte.com/2009/",
-  "crawled_at": "2026-12-01T18:04:40Z",
+  "crawled_at": "2026-12-01T18:25:52Z",
   "candidate_pages": 0,
   "sessions": [
     {
@@ -2879,5 +2879,6 @@
   ],
   "status": "unavailable",
   "notes": "公式アーカイブの個別出場者・結果ページが404のため抽出不可。日程ページのみ現存。",
-  "wayback_recovered": 14
+  "wayback_recovered": 14,
+  "wayback_browser_recovered": 0
 }

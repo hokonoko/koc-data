@@ -43,6 +43,8 @@ def discover(year: int) -> list[dict]:
                 low = u.lower()
                 if x.get("status") != "200" or "text/html" not in x.get("mime", ""):
                     continue
+                if f"/{year}/" not in u and f"blog/{year}/" not in u and f"/{year}_schedule/" not in u:
+                    continue
                 if not any(k in low for k in ["schedule", "result", "report"]):
                     continue
                 if any(x in low for x in [".gif", ".jpg", ".png", ".css", ".js"]):
@@ -75,11 +77,17 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--years", nargs="*", type=int, default=list(range(2008, 2015)))
     ap.add_argument("--fetch", type=int, default=0, help="fetch up to N records per year")
+    ap.add_argument("--reuse-index", action="store_true", help="reuse commoncrawl_index.json")
     args = ap.parse_args()
     ensure_dirs()
     index: dict[str, list[dict]] = {}
+    index_path = DATA / "commoncrawl_index.json"
+    if args.reuse_index and index_path.exists():
+        index = json.loads(index_path.read_text(encoding="utf-8"))
     for year in args.years:
-        recs = discover(year)
+        recs = index.get(str(year)) if args.reuse_index else discover(year)
+        if recs is None:
+            recs = discover(year)
         index[str(year)] = recs
         log(f"{year}: {len(recs)} Common Crawl captures")
         if args.fetch and recs:
