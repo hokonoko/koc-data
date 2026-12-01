@@ -1,0 +1,26 @@
+{
+  "fetched_at": "2026-12-01T17:12:54.168908+00:00",
+  "base": "https://raw.githubusercontent.com/gmmtea/owarai-data/main/seed_csv",
+  "files": {
+    "editions.csv": {
+      "rows": 209,
+      "koc_rows": 19
+    },
+    "final_results.csv": {
+      "rows": 6034,
+      "koc_rows": 967
+    },
+    "judge_scores.csv": {
+      "rows": 4609,
+      "koc_rows": 745
+    },
+    "edition_judges.csv": {
+      "rows": 374,
+      "koc_rows": 55
+    },
+    "judges.csv": {
+      "rows": 18,
+      "koc_rows": 18
+    }
+  }
+}

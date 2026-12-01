@@ -1,0 +1,36 @@
+# KOC（キングオブコント）歴史データ
+
+M-1グランプリ版（m1-omoroi / M-1_Grand_Pix）と同じ粒度を目指した、KOC の非公式データセットです。
+
+## データ
+
+| ファイル | 内容 |
+|---|---|
+| data/koc/editions.csv | 各年の大会情報（2008–2026、19回） |
+| data/koc/final_results.csv | 決勝結果＋準決勝進出（967行、owarai-data 由来） |
+| data/koc/judge_scores.csv | 審査員別の生得点（745行） |
+| data/koc/edition_judges.csv | 年ごとの審査員席次 |
+| data/koc/judges.csv | 審査員マスタ |
+| data/koc/rounds/{year}.json | 公式アーカイブから抽出した1回戦〜の出場者／合格者 |
+| data/koc/offices.csv | コンビ名 → 事務所（複数ソース統合） |
+| data/koc/office_master.json | コンビ名をキーにした事務所ルックアップ |
+| data/koc/COVERAGE.md | 年別・ラウンド別の収録状況 |
+
+## 再現手順
+
+    uv sync
+    uv run python scripts/fetch_owarai.py         # ① owarai-data から KOC 部分を抽出
+    uv run python scripts/crawl_archive.py        # ② 公式アーカイブをクロール
+    uv run python scripts/build_office_master.py  # ③ 事務所マスタを生成
+    uv run python scripts/validate.py             # 検証・COVERAGE.md 生成
+
+クローラーは年ごとに HTML 構造が違うため、時代別アダプターを持っています（modern / old_article / old_report_2008）。
+
+## カバレッジの現実
+
+- 決勝（2008–2026）：順位・得点・出番・ネタ名・審査員別得点・当時事務所まで完全に近い形で取得可。
+- 準決勝：進出者名は取得可（owarai-data の 準決勝進出 行）。
+- 1回戦〜：公式アーカイブに会場・日程単位の「出場者一覧」「合格者一覧」があり、名前単位で抽出可能。ただし事務所は一部のページにしか書かれていません。
+- 事務所：決勝進出者は Wikipedia から当時所属を取得。1回戦全員分は M-1オモロイの belong との名前突き合わせで補完しています（年ごとの所属ではない点に注意）。
+
+詳しくは DATA_NOTICE.md と生成された COVERAGE.md を参照してください。

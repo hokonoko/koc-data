@@ -1,0 +1,9 @@
+[project]
+name = "koc-data"
+version = "0.1.0"
+description = "Build scripts for the KOC (King of Conte) historical dataset"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+]
