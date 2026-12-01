@@ -48,17 +48,18 @@ def clean_lines(text: str, *, allow_parens: bool = True) -> list[str]:
 
 def infer_round(text: str) -> str:
     t = text.replace(" ", "")
-    if "準決勝" in t:
+    u = t.lower()
+    if "準決勝" in t or re.search(r"sf\d|semi[-_]?final|準決", u):
         return "semifinal"
-    if "準々決勝" in t:
+    if "準々決勝" in t or re.search(r"qf\d|quater|準々", u):
         return "quarterfinal"
-    if "決勝" in t:
+    if "決勝" in t or "finalist" in u or re.search(r"/final", u):
         return "final"
-    if "3回戦" in t or "三次予選" in t:
+    if "3回戦" in t or "三次予選" in t or re.search(r"y0?3[-/]?\d*", u):
         return "third"
-    if "2回戦" in t or "2次予選" in t or "二次予選" in t or re.search(r"y2[-/]?", t):
+    if "2回戦" in t or "2次予選" in t or "二次予選" in t or re.search(r"y0?2[-/]?\d*|2nd|second", u):
         return "second"
-    if "1回戦" in t or "1次予選" in t or "一次予選" in t or re.search(r"y1[-/]?", t):
+    if "1回戦" in t or "1次予選" in t or "一次予選" in t or re.search(r"y0?1[-/]?\d*|yosen01", u):
         return "first"
     return "unknown"
 
@@ -188,6 +189,19 @@ def parse_old_article(soup: BeautifulSoup, url: str) -> dict:
     }
 
 
+def parse_news_page(soup: BeautifulSoup, url: str) -> dict:
+    title = soup.title.get_text(" ", strip=True) if soup.title else ""
+    date, venue = infer_date_venue(title)
+    body = soup.select_one(".entry-content") or soup.select_one(".pass_list") or soup.select_one("article")
+    text = body.get_text("\n", strip=True) if body else ""
+    names = clean_lines(text)
+    return {
+        "url": url, "title": title, "round": infer_round(title + " " + url),
+        "date": date, "venue": venue, "groups": [], "entrants": [],
+        "passed": names, "parse_mode": "news_passlist",
+    }
+
+
 def parse_2008_report(soup: BeautifulSoup, url: str) -> list[dict]:
     out = []
     for h in soup.find_all("h3", class_="subtit2"):
@@ -216,7 +230,7 @@ def internal_links(soup: BeautifulSoup, page_url: str, year: int) -> list[str]:
             continue
         if BASE + f"/{year}/" == href.rstrip("/") + "/":
             continue
-        if any(x in href for x in ["/entry/", "/about/", "/contact/", "/news/"]):
+        if any(x in href for x in ["/entry/", "/about/", "/contact/"]):
             continue
         if href.endswith((".css", ".js", ".png", ".jpg")):
             continue
@@ -243,6 +257,22 @@ def candidate_urls(year: int) -> list[str]:
     else:  # 2008-2014
         idx = [f"{base}/report/", f"{base}/report/index.html", f"{base}/schedule/"]
         pattern = re.compile(rf"/{year}/report/.+\.html?$")
+
+    if year >= 2022:
+        news_index = f"{BASE}/{year}/news/"
+        found: list[str] = []
+        for u in idx + [news_index]:
+            try:
+                soup = BeautifulSoup(get(u, tries=2).content, "html.parser")
+            except Exception as exc:  # noqa: BLE001
+                log(f"  index skip {u}: {exc}")
+                continue
+            links = [h for h in internal_links(soup, u, year) if pattern.search(h)]
+            if u == news_index:
+                links = [h for h in internal_links(soup, u, year)
+                         if any(k in h.lower() for k in ["pass", "finalist", "semifinal", "2nd", "/qf", "/sf"])]
+            found.extend(links)
+        return list(dict.fromkeys(found))
 
     found: list[str] = []
     for u in idx:
@@ -277,7 +307,9 @@ def crawl_year(year: int, delay: float, only_round: str | None) -> dict:
             )
         if not keep:
             continue
-        if year <= 2014 and "/report/" in url:
+        if "/news/" in url and year >= 2022:
+            items = [parse_news_page(soup, url)]
+        elif year <= 2014 and "/report/" in url:
             items = parse_2008_report(soup, url)
         else:
             items = [parse_modern(soup, url)] if year >= 2022 else [parse_old_article(soup, url)]

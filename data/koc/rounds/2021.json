@@ -7,7 +7,7 @@
     {
       "url": "https://archive.king-of-conte.com/2021/2021/05/y01.html",
       "title": "【1】6月17日(木) 南大塚ホール[東京] | キングオブコント2021",
-      "round": "unknown",
+      "round": "first",
       "date": "6月17日",
       "venue": "東京",
       "groups": [
@@ -202,7 +202,7 @@
     {
       "url": "https://archive.king-of-conte.com/2021/2021/05/y02.html",
       "title": "【2】6月19日(土) [札幌] | キングオブコント2021",
-      "round": "unknown",
+      "round": "second",
       "date": "6月19日",
       "venue": "札幌",
       "groups": [
@@ -329,7 +329,7 @@
     {
       "url": "https://archive.king-of-conte.com/2021/2021/05/y03.html",
       "title": "【3】6月25日(金) [福岡] | キングオブコント2021",
-      "round": "unknown",
+      "round": "third",
       "date": "6月25日",
       "venue": "福岡",
       "groups": [

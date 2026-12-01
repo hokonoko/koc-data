@@ -18,14 +18,14 @@
 - rounds/2016.json: セッション 51 / 出場者 2825 / 合格者 225 / final=1, first=20, semifinal=1, unknown=29
 - rounds/2017.json: セッション 43 / 出場者 2636 / 合格者 208 / first=16, quarterfinal=1, semifinal=1, unknown=25
 - rounds/2018.json: セッション 42 / 出場者 2873 / 合格者 376 / first=16, quarterfinal=1, semifinal=1, unknown=24
-- rounds/2019.json: セッション 47 / 出場者 2530 / 合格者 313 / first=27, quarterfinal=1, second=4, semifinal=1, unknown=14
+- rounds/2019.json: セッション 47 / 出場者 2530 / 合格者 313 / first=28, quarterfinal=1, second=5, semifinal=1, third=1, unknown=11
 - rounds/2020.json: セッション 19 / 出場者 174 / 合格者 326 / first=15, quarterfinal=1, semifinal=1, unknown=2
-- rounds/2021.json: セッション 49 / 出場者 3452 / 合格者 306 / final=1, first=30, quarterfinal=1, second=4, semifinal=1, unknown=12
-- rounds/2022.json: セッション 28 / 出場者 3487 / 合格者 311 / first=19, second=4, unknown=5
-- rounds/2023.json: セッション 27 / 出場者 3456 / 合格者 340 / first=20, quarterfinal=3, second=4
-- rounds/2024.json: セッション 27 / 出場者 3612 / 合格者 373 / first=20, quarterfinal=3, second=4
-- rounds/2025.json: セッション 26 / 出場者 3880 / 合格者 388 / first=19, quarterfinal=3, second=4
-- rounds/2026.json: セッション 26 / 出場者 3794 / 合格者 396 / first=19, quarterfinal=3, second=4
+- rounds/2021.json: セッション 49 / 出場者 3452 / 合格者 306 / final=1, first=31, quarterfinal=1, second=5, semifinal=1, third=1, unknown=9
+- rounds/2022.json: セッション 32 / 出場者 3487 / 合格者 353 / first=19, quarterfinal=4, second=4, semifinal=5
+- rounds/2023.json: セッション 32 / 出場者 3528 / 合格者 550 / final=1, first=20, quarterfinal=3, second=5, semifinal=3
+- rounds/2024.json: セッション 30 / 出場者 3682 / 合格者 387 / final=1, first=20, quarterfinal=3, second=4, semifinal=2
+- rounds/2025.json: セッション 31 / 出場者 3952 / 合格者 621 / final=1, first=19, quarterfinal=4, second=5, semifinal=2
+- rounds/2026.json: セッション 31 / 出場者 3864 / 合格者 627 / final=1, first=19, quarterfinal=4, second=5, semifinal=2
 
 決勝進出チーム 87 組のうち、事務所マスタに存在するチーム: 85 組 (98%)
 

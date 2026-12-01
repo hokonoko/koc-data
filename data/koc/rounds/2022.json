@@ -1,8 +1,8 @@
 {
   "year": 2022,
   "source_base": "https://archive.king-of-conte.com/2022/",
-  "crawled_at": "2026-12-01T17:24:52Z",
-  "candidate_pages": 29,
+  "crawled_at": "2026-12-01T17:57:06Z",
+  "candidate_pages": 33,
   "sessions": [
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/y1-01/",
@@ -10960,7 +10960,7 @@
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/qf01/",
       "title": "8月16日(火) – キングオブコント2022",
-      "round": "unknown",
+      "round": "quarterfinal",
       "date": "8月16日",
       "venue": "",
       "groups": [
@@ -11185,7 +11185,7 @@
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/qf02/",
       "title": "8月17日(水) – キングオブコント2022",
-      "round": "unknown",
+      "round": "quarterfinal",
       "date": "8月17日",
       "venue": "",
       "groups": [
@@ -11416,7 +11416,7 @@
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/qf03/",
       "title": "8月18日(木) – キングオブコント2022",
-      "round": "unknown",
+      "round": "quarterfinal",
       "date": "8月18日",
       "venue": "",
       "groups": [
@@ -11571,7 +11571,7 @@
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/sf01/",
       "title": "9月1日(木) – キングオブコント2022",
-      "round": "unknown",
+      "round": "semifinal",
       "date": "9月1日",
       "venue": "",
       "groups": [
@@ -11660,7 +11660,7 @@
     {
       "url": "https://archive.king-of-conte.com/2022/schedule/sf02/",
       "title": "9月2日(金) – キングオブコント2022",
-      "round": "unknown",
+      "round": "semifinal",
       "date": "9月2日",
       "venue": "",
       "groups": [
@@ -11745,6 +11745,96 @@
       ],
       "passed": [],
       "parse_mode": "modern"
+    },
+    {
+      "url": "https://archive.king-of-conte.com/2022/news/sf-kekka/",
+      "title": "【準決勝】合格発表方法について – キングオブコント2022",
+      "round": "semifinal",
+      "date": "",
+      "venue": "",
+      "groups": [],
+      "entrants": [],
+      "passed": [
+        "準決勝の合格発表は開催日ごとに行いません。",
+        "ファイナリストは9/6(火)12時頃キングオブコント公式Twitter・ホームページにて発表します。"
+      ],
+      "parse_mode": "news_passlist"
+    },
+    {
+      "url": "https://archive.king-of-conte.com/2022/news/sf-online/",
+      "title": "【緊急決定！】準決勝配信について – キングオブコント2022",
+      "round": "semifinal",
+      "date": "",
+      "venue": "",
+      "groups": [],
+      "entrants": [],
+      "passed": [
+        "【準決勝Day1】",
+        "9/3(土)17:00～9月6日(火)10:00配信",
+        "購入は",
+        "こちら",
+        "【準決勝Day2】",
+        "9/4(日)14:00～9月6日(火)10:00配信",
+        "3,500円(税込)",
+        "※生ライブ配信ではございません。",
+        "※音源・音楽等の諸事情で、出演者一部のネタを配信しない場合や映像の一部を無音にする場合がございます。"
+      ],
+      "parse_mode": "news_passlist"
+    },
+    {
+      "url": "https://archive.king-of-conte.com/2022/news/qf-online/",
+      "title": "【準々決勝】FANY ONLINE チケットにて配信中！ – キングオブコント2022",
+      "round": "quarterfinal",
+      "date": "",
+      "venue": "",
+      "groups": [],
+      "entrants": [],
+      "passed": [
+        "準々決勝の配信が開始しました！ぜひご覧ください。",
+        "①8/21(日)18:00~8月28日(日)18:00配信",
+        "購入は",
+        "こちら",
+        "②8/22(月)20:00~8月29日(月)20:00配信",
+        "③8/23(火)20:00~8月30日(火)20:00配信",
+        "④8/24(水)20:00~8月31日(水)20:00配信",
+        "3,000円(税込)",
+        "準々決勝3公演を4本に振り分けて配信します。",
+        "※準々決勝8/16(火)・17(水)・18(木)各日劇場公演の出場者を、8/21(日)・22(月)・23(火)・24(水)配信コンテンツに振り分けるため、登場順等は公演と配信コンテンツで異なります。",
+        "※準決勝進出者のネタは配信いたしません。",
+        "※生ライブ配信ではございません。",
+        "※音源・音楽等の諸事情で、出演者一部のネタを配信しない場合や映像の一部を無音にする場合がございます。"
+      ],
+      "parse_mode": "news_passlist"
+    },
+    {
+      "url": "https://archive.king-of-conte.com/2022/news/sf-ticket/",
+      "title": "【準決勝】観覧チケット情報 – キングオブコント2022",
+      "round": "semifinal",
+      "date": "",
+      "venue": "",
+      "groups": [],
+      "entrants": [],
+      "passed": [
+        "キングオブコント準決勝が始まります！",
+        "9月1日(木)",
+        "＠",
+        "新宿文化センター 大ホール",
+        "こちら",
+        "9月2日(金)",
+        "@新宿文化センター 大ホール",
+        "＜現地＞",
+        "前売指定",
+        "1階席　7,200円(税込)",
+        "2階席　6,500円(税込)",
+        "当日指定",
+        "1階席　7,700円(税込)",
+        "2階席　7,000円(税込)",
+        "※先行プレミアム会員限定※",
+        "当落発表：8/23(火)18:00",
+        "一般発売日：8/26(金)10:00",
+        "※再入場はできませんのでご了承ください。"
+      ],
+      "parse_mode": "news_passlist"
     }
   ]
 }
