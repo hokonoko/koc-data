@@ -2,6 +2,24 @@
 
 M-1グランプリ版（m1-omoroi / M-1_Grand_Pix）と同じ粒度を目指した、KOC の非公式データセットです。
 
+
+## 出典
+
+データファイルごとの出典リンクは [SOURCES.md](SOURCES.md) にまとめています。各データの著作権は元の権利者に帰属します。
+
+## 免責事項
+
+本リポジトリは **非公式・無保証** です。データの正確性・完全性・最新性を保証しません。本リポジトリおよび収録データの利用によって生じたいかなる損害についても、運用者は責任を負いません。
+
+## 削除依頼・権利に関するお問い合わせ
+
+削除依頼、誤りの指摘、権利に関するお問い合わせは、以下の **GitHub Issue または Pull Request** で送ってください。
+
+- Issue: https://github.com/hokonoko/koc-data/issues/new
+- Pull Request: https://github.com/hokonoko/koc-data/compare
+
+内容を確認のうえ、速やかに対応します。
+
 ## データ
 
 | ファイル | 内容 |
