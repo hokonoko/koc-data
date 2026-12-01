@@ -8,7 +8,7 @@
 - edition_judges.csv: 55 行 / 年: 2015-2025
 - offices.csv: 45050 行 / 年: 2008-2026
 - rounds/2008.json: セッション 26 / 出場者 0 / 合格者 403 / final=1, first=18, second=7
-- rounds/2009.json: セッション 0 / 出場者 0 / 合格者 0 / 
+- rounds/2009.json: セッション 14 / 出場者 1276 / 合格者 0 / first=14
 - rounds/2010.json: セッション 0 / 出場者 0 / 合格者 0 / 
 - rounds/2011.json: セッション 0 / 出場者 0 / 合格者 0 / 
 - rounds/2012.json: セッション 0 / 出場者 0 / 合格者 0 / 
