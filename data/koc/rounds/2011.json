@@ -1,9 +1,10 @@
 {
   "year": 2011,
   "source_base": "https://archive.king-of-conte.com/2011/",
-  "crawled_at": "2026-12-01T17:14:07Z",
+  "crawled_at": "2026-12-01T18:05:24Z",
   "candidate_pages": 0,
   "sessions": [],
   "status": "unavailable",
-  "notes": "公式アーカイブの個別出場者・結果ページが404のため抽出不可。日程ページのみ現存。"
+  "notes": "公式アーカイブの個別出場者・結果ページが404のため抽出不可。日程ページのみ現存。",
+  "wayback_recovered": 0
 }
